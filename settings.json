@@ -1,0 +1,59 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.iconTheme": "symbols",
+    "typescript.updateImportsOnFileMove.enabled": "never",
+    "editor.formatOnSave": true,
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    // "editor.minimap.enabled": false,
+    "editor.fontSize": 14,
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.lineHeight": 1.8,
+    // "editor.rulers": [80, 120],
+    "editor.fontLigatures": true,
+    "workbench.editor.labelFormat": "short",
+    "explorer.compactFolders": false,
+    // "breadcrumbs.enabled": false,
+    "workbench.activityBar.location": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontal": "hidden",
+    "custom-ui-style.electron": {
+        "titleBarStyle": "hiddenInset",
+        "trafficLightPosition": {
+            "x": 11,
+            "y": 10
+        }
+    },
+    // "custom-ui-style.font.sansSerif": "JetBrains Mono",
+    "workbench.layoutControl.enabled": false,
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "comment",
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            }
+        ]
+    },
+    // "editor.stickyScroll.enabled": false,
+    //   "editor.codeLens": false,
+    "extensions.ignoreRecommendations": true,
+    "workbench.colorTheme": "Catppuccin Frappé",
+    // "custom-ui-style.stylesheet": {
+    //   ".monaco-workbench": {
+    //     // Activity bar
+    //     ".label-name": {
+    //       "font-size": "14px !important;"
+    //     }
+    //   }
+    // }
+    // we try to make semantic highlighting look good
+    "editor.semanticHighlighting.enabled": true,
+    // prevent VSCode from modifying the terminal colors
+    "terminal.integrated.minimumContrastRatio": 1,
+    // make the window's titlebar use the workbench colors
+    "window.titleBarStyle": "custom",
+    "github.copilot.nextEditSuggestions.enabled": true
+}
